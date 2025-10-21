@@ -1,0 +1,181 @@
+/* Reset some default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f7f8;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Header styles */
+header {
+    background-color: #fff;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.logo {
+    font-size: 1.8rem;
+    color: #2c3e50;
+    font-weight: bold;
+}
+
+.navigation a {
+    color: #2c3e50;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.navigation a:hover {
+    color: #3498db;
+}
+
+/* Sign up form container */
+.sign-up-form {
+    background-color: #fff;
+    max-width: 400px;
+    margin: 50px auto 80px;
+    padding: 40px 30px;
+    border-radius: 8px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.sign-up-form img {
+    width: 80px;
+    margin-bottom: 20px;
+}
+
+.sign-up-form h1 {
+    margin-bottom: 30px;
+    font-size: 2rem;
+    color: #2c3e50;
+}
+
+/* Input fields */
+.input-box {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    border: 1.8px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+.input-box:focus {
+    border-color: #3498db;
+    outline: none;
+}
+
+/* Checkbox label */
+form p label {
+    font-size: 0.9rem;
+    color: #555;
+    cursor: pointer;
+    user-select: none;
+}
+
+form p label input[type="checkbox"] {
+    margin-right: 10px;
+    width: 16px;
+    height: 16px;
+    vertical-align: middle;
+    cursor: pointer;
+}
+
+/* Buttons */
+.signup-btn,
+.twitter-btn {
+    width: 100%;
+    padding: 12px 0;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+}
+
+.signup-btn {
+    background-color: #3498db;
+    color: #fff;
+}
+
+.signup-btn:hover {
+    background-color: #2980b9;
+}
+
+.twitter-btn {
+    background-color: #1da1f2;
+    color: #fff;
+}
+
+.twitter-btn:hover {
+    background-color: #0d95e8;
+}
+
+/* Divider and OR text */
+hr {
+    margin: 30px 0 15px;
+    border: none;
+    border-top: 1.5px solid #eee;
+}
+
+.or {
+    margin-bottom: 15px;
+    color: #999;
+    font-weight: 600;
+}
+
+/* Sign in link */
+form p:last-child {
+    margin-top: 25px;
+    font-size: 0.95rem;
+    color: #555;
+}
+
+form p:last-child a {
+    color: #3498db;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+form p:last-child a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .sign-up-form {
+        margin: 30px 20px 50px;
+        padding: 30px 20px;
+    }
+
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .navigation {
+        margin-top: 15px;
+    }
+
+    .navigation a {
+        margin-left: 0;
+        margin-right: 15px;
+    }
+}
